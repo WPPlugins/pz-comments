@@ -1,0 +1,149 @@
+input.pz-comments-file[hidden],
+input.pz-comments-image-picker[hidden] { display: none !important; }
+.pz-comments-saved-gallery,
+.pz-comments-attachment-preview {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+.pz-comments-attachment-preview[hidden],
+.pz-comments-attachment-preview button[hidden],
+.pz-comments-saved-gallery button[hidden] { display: none !important; }
+.pz-comments-saved-track,
+.pz-comments-attachment-track { flex: 1; min-width: 0; }
+.pz-comments-saved-track {
+    height: var(--pz-comments-image-size, 144px);
+    min-height: var(--pz-comments-image-size, 144px);
+    box-sizing: content-box;
+    align-items: flex-start;
+    padding: 0;
+    border: 0;
+    overflow-y: hidden;
+}
+.pz-comments-saved-track > a {
+    display: block;
+    box-sizing: border-box;
+    height: var(--pz-comments-image-size, 144px);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    line-height: 0;
+}
+.pz-comments-saved-track > a > img {
+    display: block;
+    box-sizing: border-box;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    max-height: none;
+    width: var(--pz-comments-image-size, 144px) !important;
+    height: var(--pz-comments-image-size, 144px) !important;
+    max-width: none !important;
+}
+.pz-comments-attachment-track {
+    height: var(--pz-comments-image-size, 144px);
+    min-height: var(--pz-comments-image-size, 144px);
+    box-sizing: content-box;
+    align-items: flex-start;
+    padding: 0;
+    border: 0;
+    overflow-y: hidden;
+}
+.pz-comments-attachment-card {
+    box-sizing: border-box;
+    height: var(--pz-comments-image-size, 144px);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    line-height: 0;
+    background: #f0f0f0;
+}
+.pz-comments-attachment-card > img {
+    box-sizing: border-box;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    max-height: none;
+}
+.pz-comments-attachment-preview button:disabled { opacity: .4; cursor: default; }
+.pz-comments-file-access-note { color: #ff0000; }
+
+.pz-comments-saved-track.pz-comments-is-scrolling,
+.pz-comments-saved-track.pz-comments-is-scrolling * {
+    cursor: grabbing !important;
+    user-select: none;
+}
+
+.pz-comments-saved-gallery > button,
+.pz-comments-attachment-preview > button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
+    padding: 0;
+    border: 1px solid #a9cee4;
+    border-radius: 50%;
+    background: #f0f9ff;
+    color: #4387ad;
+    box-shadow: 0 2px 4px #4285a51a;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color .15s, box-shadow .15s;
+}
+.pz-comments-saved-gallery > button:hover:not(:disabled),
+.pz-comments-attachment-preview > button:hover:not(:disabled) {
+    background: #dff2ff;
+    box-shadow: 0 2px 6px #4285a52b;
+}
+.pz-comments-saved-gallery > button:disabled,
+.pz-comments-attachment-preview > button:disabled {
+    opacity: .4;
+    box-shadow: none;
+    cursor: default;
+}
+
+.pz-comments-saved-gallery,
+.pz-comments-attachment-preview { position: relative; gap: 0; }
+.pz-comments-saved-gallery > button,
+.pz-comments-attachment-preview > button {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.pz-comments-saved-gallery > .pz-comments-gallery-previous,
+.pz-comments-attachment-preview > button:first-child { left: 4px; }
+.pz-comments-saved-gallery > .pz-comments-gallery-next,
+.pz-comments-attachment-preview > button:last-child { right: 4px; }
+
+.pz-comments-saved-gallery > button,
+.pz-comments-attachment-preview > button {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .3s ease, visibility 0s, background-color .15s, box-shadow .15s;
+}
+.pz-comments-saved-gallery > button.pz-comments-arrow-hidden,
+.pz-comments-attachment-preview > button.pz-comments-arrow-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .3s ease, visibility 0s .3s;
+}
+@media (prefers-reduced-motion: reduce) {
+    .pz-comments-saved-gallery > button,
+    .pz-comments-attachment-preview > button { transition: none; }
+}
+
+.pz-comments-attachment-track { touch-action: none; user-select: none; cursor: grab; }
+.pz-comments-attachment-track.pz-comments-is-scrolling,
+.pz-comments-attachment-track.pz-comments-is-scrolling * { cursor: grabbing !important; }

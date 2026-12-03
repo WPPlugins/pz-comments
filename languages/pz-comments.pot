@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Pz-Comments 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_attr__;esc_html_e;esc_attr_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: pz-comments.php:47
+msgid "Settings"
+msgstr ""
+
+#: pz-comments.php:90
+msgid "Recent comments"
+msgstr ""
+
+#: pz-comments.php:91
+msgid "Displays comments in speech bubbles and allows image attachments."
+msgstr ""
+
+#: pz-comments.php:94
+msgid "Comments"
+msgstr ""
+
+#: pz-comments.php:97
+msgid "Maximum file size"
+msgstr ""
+
+#: pz-comments.php:98
+msgid "MB (1 to 100)"
+msgstr ""
+
+#: pz-comments.php:101
+msgid "Maximum number of images"
+msgstr ""
+
+#: pz-comments.php:102
+msgid "files (0 to 10)"
+msgstr ""
+
+#: pz-comments.php:104
+msgid "Comment layout"
+msgstr ""
+
+#: pz-comments.php:104
+msgid "Use speech bubbles for comments"
+msgstr ""
+
+#: pz-comments.php:105
+msgid "Markdown"
+msgstr ""
+
+#: pz-comments.php:105
+msgid "Enable Markdown formatting"
+msgstr ""
+
+#: pz-comments.php:106
+msgid "Guest"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Background color"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Placement:"
+msgstr ""
+
+#: pz-comments.php:106
+msgid "Left aligned"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Icon:"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Gravatar"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Logged-in user"
+msgstr ""
+
+#: pz-comments.php:107
+msgid "Right aligned"
+msgstr ""
+
+#: pz-comments.php:109
+msgid "Save Changes"
+msgstr ""
+
+#: pz-comments.php:125
+#, php-format
+msgid "Select images (up to %1$d MB per file, %2$d files)"
+msgstr ""
+
+#: pz-comments.php:129
+msgid "Clear image selection"
+msgstr ""
+
+#: pz-comments.php:132
+msgid "You cannot attach multiple files with the same name."
+msgstr ""
+
+#: pz-comments.php:133
+#, php-format
+msgid "The image file is too large. (Maximum: %d MB)"
+msgstr ""
+
+#: pz-comments.php:345
+msgid "Attached images"
+msgstr ""
+
+#: pz-comments.php:187
+msgid "Replace images or remove attachments. Removing an attachment permanently deletes its image file."
+msgstr ""
+
+#: pz-comments.php:197
+msgid "Replace this image"
+msgstr ""
+
+#: pz-comments.php:198
+msgid "Remove attachment and delete image"
+msgstr ""
+
+#: pz-comments.php:201
+msgid "Add images"
+msgstr ""
+
+#: pz-comments.php:202
+#, php-format
+msgid "Maximum file size: %1$d MB. Maximum number of images: %2$d."
+msgstr ""
+
+#: pz-comments.php:347
+#, php-format
+msgid "Attachment %d"
+msgstr ""
+
+#: pz-comments-template.php:95
+msgid "Edit"
+msgstr ""
+
+#: pz-comments-template.php:110
+msgid "Reply to this thread"
+msgstr ""
+
+#: pz-comments-template.php:120
+msgid "Markdown formatting is supported: **bold**, *italic*, `code`, headings, lists, and quotes."
+msgstr ""
+
+#: pz-comments-template.php:131
+msgid "Markdown preview"
+msgstr ""
+
+#: pz-comments-template.php:132
+msgid "Comment preview"
+msgstr ""
+
+msgid "[Pz] Comments"
+msgstr ""
+
+msgid "Unsaved changes"
+msgstr ""
+
+msgid "Warn before leaving the page with an unsubmitted comment."
+msgstr ""
+
+msgid "Preview mode"
+msgstr ""
+
+msgid "Always show preview"
+msgstr ""
+
+msgid "Switch between editor and preview"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Who can view images"
+msgstr ""
+
+msgid "Everyone"
+msgstr ""
+
+msgid "Administrators only"
+msgstr ""
+
+msgid "Only administrators can view these images."
+msgstr ""
+
+msgid "Upload key"
+msgstr ""
+
+msgid "Show upload key"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Image display size"
+msgstr ""
+
+msgid "(24–320)"
+msgstr ""
+
+msgid "Comment moderation"
+msgstr ""
+
+msgid "Hold comments with images for moderation."
+msgstr ""
+
+msgid "Uninstall settings"
+msgstr ""
+
+msgid "Delete all image files when uninstalling the plugin."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "[Pz] Comments Settings"
+msgstr ""
+
+msgid "Drag to scroll horizontally. Hold an image for 0.5 seconds to reorder it. Changes are saved when you update the comment."
+msgstr ""
+
+msgid "Removing an attachment permanently deletes its image file when you update the comment."
+msgstr ""
+
+msgid "Insert images before this image"
+msgstr ""
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Move image left"
+msgstr ""
+
+msgid "Move image right"
+msgstr ""
+
+msgid "The maximum number of images has been reached."
+msgstr ""
+
+msgid "Please select an image file."
+msgstr ""
+
+msgid "Image resizing"
+msgstr ""
+
+msgid "Use high-quality image resizing"
+msgstr ""
+
+msgid "Select images"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Advanced (Debug)"
+msgstr ""
+
+msgid "Admin bar"
+msgstr ""
+
+msgid "Show the menu in the admin bar."
+msgstr ""
+
+msgid "Comments/Settings"
+msgstr ""
+
+msgid "Restore default settings"
+msgstr ""
+
+msgid "Restore all settings to their defaults?"
+msgstr ""
+
+msgid "Settings restored to defaults."
+msgstr ""
+
+msgid "You do not have permission to reset these settings."
+msgstr ""
+
+msgid "About the author"
+msgstr ""
+
+msgid "Author's site"
+msgstr ""
+
+msgid "Popozure."
+msgstr ""
+
+msgid "Poporon's PC daily diary"
+msgstr ""
+
+msgid "Author's Twitter account"
+msgstr ""
+
+msgid "Donation"
+msgstr ""
+
+msgid "Comments Settings"
+msgstr ""
